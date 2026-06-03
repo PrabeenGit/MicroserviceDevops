@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;Employee.java&apos; to &apos;EmployeeAddressService/src/main/java/com.employee.eurekaserver.entity&apos;&#x0D;&#x0A;- Original project: &apos;employee-service&apos;&#x0D;&#x0A;- Destination element: &apos;EmployeeAddressService/src/main/java/com.employee.eurekaserver.entity&apos;&#x0D;&#x0A;- Original element: &apos;com.employee.employeService.entity.Employee.java&apos;" description="Copy compilation unit" destination="=EmployeeAddressService/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.employee.eurekaserver.entity" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.employee.employeService.entity{Employee.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1756148580862" units="1" version="1.0"/>
+</session>
